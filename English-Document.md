@@ -70,7 +70,7 @@ for example `docker run --name rssbot -d -e RSSBOT_TOKEN=123456:abcdef123456-U f
 
 # Setting
 
-**All setting can be set by either environment variable or in `config.ts`**
+**All setting can be set by either environment variable or in `config.ts`. You need to build again after changing ts file**
 
 | setting            | env                 | default/require                                                | description                                                                  |
 | ------------------ | ------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------- |
