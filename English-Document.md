@@ -1,8 +1,6 @@
 # NodeRSSBot
 
-Another telegram RSSBot in Node.js
-
-An RSSBot in telegram similar to [https://github.com/iovxw/rssbot/](https://github.com/iovxw/rssbot/). But this time in Node.js.
+Yet Another telegram RSSBot. But this time in Node.js.
 
 # Support version
 
