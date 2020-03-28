@@ -18,6 +18,7 @@ RSS is parsered using [rss-parser](https://www.npmjs.com/package/rss-parser)
 /viewall   - view all subscriptions and number of subscribers need to enable in settings
 /import    - reply this message a opml file to import(in group)
 /lang      - change language
+/heath     - show the heath of actively subscribed feed
 ```
 
 Automatically detecting RSS feed ，you can use `/sub https://www.fengkx.top` rather than `/sub https://www.fengkx.top/atom.xml`
