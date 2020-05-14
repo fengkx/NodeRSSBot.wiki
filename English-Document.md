@@ -78,7 +78,7 @@ for example `docker run --name rssbot -d -e RSSBOT_TOKEN=123456:abcdef123456-U f
 | token              | RSSBOT_TOKEN        | **require**                                                    | [telegram bot token](https://core.telegram.org/bots#3-how-do-i-create-a-bot) |
 | db_path            | RSSBOT_DB_PATH      | data/database.db                                               | path to store database file                                                  |
 | lang               | RSSBOT_LANG         | zh-cn                                                          | language                                                                     |
-| item_num           | RSSBOT_ITEM_NUM     | 10                                                             | send the laset number of item                                                |
+| item_num           | RSSBOT_ITEM_NUM     | 10                                                             | send at most ? latest item                                                |
 | fetch_gap          | RSSBOT_FETCH_GAP    | 5m                                                             | fetch gap                                                                    |
 | notify_error_count | NOTIFY_ERR_COUNT    | 5                                                              | error count when it will notfiy                                              |
 | view_all           | RSSBOT_VIEW_ALL     | false                                                          | enable or not                                                                |
