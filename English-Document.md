@@ -78,7 +78,7 @@ for example `docker run --name rssbot -d -e RSSBOT_TOKEN=123456:abcdef123456-U f
 | token              | RSSBOT_TOKEN        | **require**                                                    | [telegram bot token](https://core.telegram.org/bots#3-how-do-i-create-a-bot) |
 | db_path            | RSSBOT_DB_PATH      | data/database.db                                               | path to store database file                                                  |
 | lang               | RSSBOT_LANG         | zh-cn                                                          | language                                                                     |
-| item_num           | RSSBOT_ITEM_NUM     | 10                                                             | send at most ? latest item                                                |
+| item_num           | RSSBOT_ITEM_NUM     | 10                                                             | send at most ? latest item                                                   |
 | fetch_gap          | RSSBOT_FETCH_GAP    | 5m                                                             | fetch gap                                                                    |
 | notify_error_count | NOTIFY_ERR_COUNT    | 5                                                              | error count when it will notfiy                                              |
 | view_all           | RSSBOT_VIEW_ALL     | false                                                          | enable or not                                                                |
@@ -88,6 +88,7 @@ for example `docker run --name rssbot -d -e RSSBOT_TOKEN=123456:abcdef123456-U f
 | proxy.host         | PROXY_HOST          | null                                                           | proxy host                                                                   |
 | proxy.port         | PROXY_PORT          | null                                                           | proxy port                                                                   |
 | resptimeout        | RSSBOT_RESP_TIMEOUT | 40(s)                                                          | proxy port                                                                   |
+| allow_list         | RSSBOT_ALLOW_LIST   | null                                                           | allow list by [user id](https://t.me/userinfobot) splited by comma           |
 
 fetch_gap can be set in how many minutes or hours。m for minute， h for hour
 
@@ -100,4 +101,3 @@ translate the file in `i18n` in another yaml and make a pull request (๑•̀�
 ## support language
 
 set `lang` setting using one of the languages in [I18N](https://github.com/fengkx/NodeRSSBot/tree/master/i18n)
-
