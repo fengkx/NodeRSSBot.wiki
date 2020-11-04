@@ -35,7 +35,7 @@ for channel, import send a opml file name by channel id with a opml suffix name 
 
 viewall can only be used in private chat
 
-# Depolyment
+# Deployment
 
 ## Docker
 
