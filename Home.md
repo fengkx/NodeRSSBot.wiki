@@ -1,5 +1,5 @@
 Welcome to the NodeRSSBot wiki!
 
-[English Document](https://github.com/fengkx/NodeRSSBot/wiki/English-Document)
+[English Document](https://rssbot.vercel.app/)
 
-[中文文档](https://github.com/fengkx/NodeRSSBot/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%A3)
+[中文文档](https://rssbot.vercel.app/zh)
